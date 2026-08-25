@@ -1,4 +1,4 @@
-# GoExplore_analytics_dashboard
+# GoExplore_DataStudio_analytics_dashboard
 
 A business intelligence project analyzing sales performance and market expansion opportunities for **GoExplore**, a camping and hiking equipment supplier, using **Google BigQuery**, **Google Sheets**, and **Looker Studio (Data Studio)**.
 
